@@ -346,6 +346,12 @@ touch app/Http/Responses/RoleBasedRegistrationResponse.php
 docker compose exec app sh -lc '
 touch app/Http/Responses/CommonLogoutResponse.php
 '
+docker compose exec app composer require packstub/filament-account-switcher
+docker compose exec app php artisan packstub-account-switcher:install
+docker compose exec app php artisan make:filament-page TeacherProfile --panel=teacher
+docker compose exec app php artisan make:filament-page StudentProfile --panel=student
+
+
 
 
 
