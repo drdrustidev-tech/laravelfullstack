@@ -494,6 +494,7 @@ docker compose exec app php artisan make:filament-page Student/ViewLessonPlan
 docker compose exec app php artisan make:filament-page AdminReport/AttendencePercentage
 docker compose exec app php artisan make:filament-resource AttendanceReport --model=ProfYearSessionEnrolment --panel=teacher
 docker compose exec app php artisan make:filament-page AttendanceSummary
+docker compose exec app php artisan make:filament-page TeacherLogBook
 
 
 
