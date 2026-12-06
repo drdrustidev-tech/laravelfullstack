@@ -1,1 +1,17 @@
+git clone -b version-15 https://github.com/frappe/frappe_docker.git erpnext-v15
+cd erpnext-v15
+Copy-Item example.env .env
+notepad .env
 
+docker compose --env-file .env \
+  -f compose.yaml \
+  -f overrides/compose.mariadb.yaml \
+  -f overrides/compose.redis.yaml \
+  -f overrides/compose.noproxy.yaml \
+  config > compose.custom.yaml
+
+docker compose -f compose.custom.yaml config --quiet
+
+docker compose -p erpnext-v15 -f compose.custom.yaml up -d
+
+docker compose -p erpnext-v15 -f compose.custom.yaml ps
