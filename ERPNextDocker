@@ -15,3 +15,9 @@ docker compose -f compose.custom.yaml config --quiet
 docker compose -p erpnext-v15 -f compose.custom.yaml up -d
 
 docker compose -p erpnext-v15 -f compose.custom.yaml ps
+
+docker compose -p erpnext-v15 -f compose.custom.yaml exec backend bench new-site localhost --mariadb-user-host-login-scope='172.%.%.%'
+
+docker compose -p erpnext-v15 -f compose.custom.yaml exec backend bench --site localhost install-app erpnext
+
+docker compose -p erpnext-v15 -f compose.custom.yaml exec backend bench use localhost
