@@ -21,3 +21,4 @@ docker compose -p erpnext-v15 -f compose.custom.yaml exec backend bench new-site
 docker compose -p erpnext-v15 -f compose.custom.yaml exec backend bench --site localhost install-app erpnext
 
 docker compose -p erpnext-v15 -f compose.custom.yaml exec backend bench use localhost
+xx
