@@ -1,1 +1,6 @@
 
+mkdir -p ~/projects/flutter-docker/{projects,.devcontainer} && \
+touch ~/projects/flutter-docker/{Dockerfile,compose.yaml,.dockerignore} && \
+touch ~/projects/flutter-docker/.devcontainer/devcontainer.json
+
+cd flutter-docker
