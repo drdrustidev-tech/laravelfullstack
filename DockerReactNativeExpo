@@ -12,3 +12,7 @@ touch compose.yaml
 touch .dockerignore
 touch .env
 touch .gitignore
+
+docker compose exec expo bash
+cd /workspace/projects/college_app
+
