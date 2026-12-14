@@ -13,6 +13,11 @@ touch .dockerignore
 touch .env
 touch .gitignore
 
+cd ~/projects/expo-workspace
+
+docker compose down
+docker compose up -d --build --force-recreate
+
 docker compose exec expo bash
 cd /workspace/projects/college_app
 
