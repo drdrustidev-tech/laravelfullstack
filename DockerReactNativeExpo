@@ -20,4 +20,5 @@ docker compose up -d --build --force-recreate
 
 docker compose exec expo bash
 cd /workspace/projects/college_app
+npx expo start
 
