@@ -1,1 +1,14 @@
 
+mkdir -p ~/projects/expo-workspace
+
+cd ~/projects/expo-workspace
+mkdir -p config
+
+mkdir -p projects/college_app
+mkdir -p projects/institution_app
+mkdir -p projects/student_app
+touch Dockerfile
+touch compose.yaml
+touch .dockerignore
+touch .env
+touch .gitignore
