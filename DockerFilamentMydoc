@@ -1,0 +1,8 @@
+php artisan make:model Institution -m
+php artisan make:model DocumentCategory -m
+php artisan make:model Document -m
+php artisan make:model DocumentFile -m
+php artisan make:model DocumentTag -m
+php artisan make:migration create_document_tag_table
+php artisan make:model DocumentReminder -m
+php artisan make:model BackupRun -m
