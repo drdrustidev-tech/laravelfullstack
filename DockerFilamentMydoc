@@ -64,7 +64,8 @@ docker compose exec app php artisan make:filament-resource Document --generate
 
 docker compose exec app mkdir -p app/Services
 
-nano app/Services/DocumentVersionService.php
+docker compose exec app nano app/Services/DocumentVersionService.php
+docker compose exec app php artisan make:controller DocumentFileController
 
 
 
