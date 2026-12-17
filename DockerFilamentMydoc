@@ -1,3 +1,17 @@
+mkdir -p ~/projects/laravel-filament
+cd ~/projects/laravel-filament
+mkdir -p docker/php docker/nginx
+nano docker/php/Dockerfile
+nano docker/nginx/default.conf
+
+docker run --rm \
+  -u "$(id -u):$(id -g)" \
+  -v "$PWD":/app \
+  -w /app \
+  composer:2 \
+  create-project laravel/laravel:^13.0 src
+
+
 php artisan make:model Institution -m
 php artisan make:model DocumentCategory -m
 php artisan make:model Document -m
