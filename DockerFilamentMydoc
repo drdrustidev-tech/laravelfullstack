@@ -51,6 +51,8 @@ docker compose exec app php artisan make:model DocumentTag -m --policy
 
 docker compose exec app php artisan make:migration create_document_tag_table
 
+docker compose exec app php artisan migrate:status
+
 
 
 
