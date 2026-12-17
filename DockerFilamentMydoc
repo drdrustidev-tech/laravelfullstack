@@ -39,15 +39,15 @@ docker compose exec app php artisan db:seed --class=RolesAndPermissionsSeeder
 docker compose exec app php artisan db:seed --class=DefaultUserSeeder
 
 
-docker compose exec app php artisan make:model Institution -m
+docker compose exec app php artisan make:model Institution -m --policy
 
-docker compose exec app php artisan make:model DocumentCategory -m
+docker compose exec app php artisan make:model DocumentCategory -m --policy
 
-docker compose exec app php artisan make:model Document -m
+docker compose exec app php artisan make:model Document -m --policy
 
-docker compose exec app php artisan make:model DocumentFile -m
+docker compose exec app php artisan make:model DocumentFile -m --policy
 
-docker compose exec app php artisan make:model DocumentTag -m
+docker compose exec app php artisan make:model DocumentTag -m --policy
 
 docker compose exec app php artisan make:migration create_document_tag_table
 
