@@ -1,8 +1,19 @@
-mkdir -p ~/projects/laravel-filament
-cd ~/projects/laravel-filament
+mkdir -p ~/projects/laravel-filament-mydoc
+cd ~/projects/laravel-filament-mydoc
 mkdir -p docker/php docker/nginx
 nano docker/php/Dockerfile
 nano docker/nginx/default.conf
+
+
+
+mkdir -p src
+
+docker run --rm \
+  --user "$(id -u):$(id -g)" \
+  -v "$PWD/src:/app" \
+  -w /app \
+  composer:2 \
+  create-project laravel/laravel:^13.0 .
 
 docker run --rm \
   -u "$(id -u):$(id -g)" \
