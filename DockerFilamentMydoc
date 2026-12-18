@@ -79,3 +79,17 @@ php artisan make:model DocumentTag -m
 php artisan make:migration create_document_tag_table
 php artisan make:model DocumentReminder -m
 php artisan make:model BackupRun -m
+
+docker compose exec app php -v
+docker compose exec app php artisan --version
+docker compose exec app composer --version
+docker compose exec app npm --version
+
+docker compose exec app composer validate
+docker compose exec app composer install \
+  --no-dev \
+  --optimize-autoloader
+
+docker compose exec app npm ci
+docker compose exec app npm run build
+
