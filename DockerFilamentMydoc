@@ -70,6 +70,9 @@ docker compose exec app nano app/Services/DocumentVersionService.php
 docker compose exec app php artisan make:controller DocumentFileController
 
 docker compose exec app php artisan make:filament-resource DocumentCategory --panel=admin
+docker compose exec app php artisan make:filament-resource Institution --panel=admin
+docker compose exec app php artisan make:filament-resource Institution --panel=admin
+
 
 
 
